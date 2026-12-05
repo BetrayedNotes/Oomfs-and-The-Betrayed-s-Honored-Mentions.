@@ -38,7 +38,7 @@ some users may be mentioned twice because they are a long time friend or special
 <a href="https://github.com/pearlsbytheshore">@pearlsbytheshore.</a>
 
 <p align="center">
-<a href="https://github.com/scarletzgrimz/Grimzrose">@Gr1mzR0se.</a>
+<a href="https://github.com/scarletzgrimz">@Gr1mzR0se.</a>
 
 <p align="center">
 <a href="https://github.com/lettersneverwritten">@lettersneverwritten.</a>
