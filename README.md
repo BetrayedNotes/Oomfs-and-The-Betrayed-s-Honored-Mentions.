@@ -82,7 +82,7 @@ ___
 <a href="https://github.com/HerWordsKill">@HerWordsKill.</a>
   
 <p align="center">
-<a href="https://github.com/santiagoh15242-rgb">@dashie (friend from discord!).</a>
+<a href="https://github.com/santiagoh15242-rgb">@dashie ‹𝟹 (my lovely boyfriend).</a>
   
 <p align="center">
 <a href="https://github.com/inf3ct3dd">@sixteen.</a>
