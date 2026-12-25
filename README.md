@@ -69,6 +69,9 @@ ___
 <a href="https://github.com/yunahcheetahpaws">@snezasaurus.</a>
 
 <p align="center">
+<a href="https://github.com/5phyr">@MY PARTNERSHIP!!!.</a>
+
+<p align="center">
 <a href="https://github.com/AnAngelsWings">@AnAngelsWings.</a>
 
 <p align="center">
