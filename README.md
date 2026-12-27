@@ -95,7 +95,7 @@ ___
 <a href="https://github.com/santiagoh15242-rgb">@dashie ‹𝟹 (my lovely boyfriend).</a>
   
 <p align="center">
-<a href="https://github.com/inf3ct3dd">@sixteen.</a>
+<a href="https://github.com/inf3ct3dd">@sixteen(this link is no longer in use).</a>
   
 ___
 
