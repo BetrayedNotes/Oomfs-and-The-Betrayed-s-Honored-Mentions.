@@ -30,6 +30,8 @@ some users may be mentioned twice because they are a long time friend or special
 <p align="center">
 ⊹₊˚‧︵‿₊୨ oomfs ୧₊‿︵‧˚₊⊹ ‹𝟹
 
+<p align="center">
+<a href="https://github.com/stridrstyle">@percy.</a>
 
 <p align="center">
 <a href="https://github.com/bodriooo">@bodriooo.</a>
@@ -69,14 +71,16 @@ ___
 <a href="https://github.com/yunahcheetahpaws">@snezasaurus.</a>
 
 <p align="center">
-<a href="https://github.com/5phyr">@MY PARTNERSHIP!!!.</a>
+<a href="https://github.com/stridrstyle">@percy.</a> 
+  
+<p align="center">
+<a href="https://github.com/5phyr">@MY LAB PARTNERSHIP!!!.</a>
 
 <p align="center">
 <a href="https://github.com/AnAngelsWings">@AnAngelsWings.</a>
 
 <p align="center">
 <a href="https://github.com/kaangeI">@Lawrence.</a>
-
 
 <p align="center">
 <a href="https://github.com/pt-walk-of-fame">@pt-walk-of-fame.</a>
